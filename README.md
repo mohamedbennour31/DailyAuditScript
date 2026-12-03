@@ -1,26 +1,42 @@
-🛡️ Windows Daily Security Audit
+Windows Daily Security Audit
 
 A lightweight PowerShell-based security auditing tool designed to perform daily Windows endpoint security checks.
 
 The script automates several defensive security checks and generates detailed TXT and HTML reports, helping Blue Team analysts identify potential security weaknesses and monitor endpoint security posture.
 
-🚀 Features
+Features
 
 The script performs the following security checks:
 
-🛡️ Windows Defender Status – Checks antivirus and real-time protection status.
-🔥 Windows Firewall – Identifies disabled firewall profiles.
-🔄 Windows Updates – Detects failed Windows update events.
-🚨 Startup Programs – Lists programs configured to run at startup for manual review.
-🔐 Failed Login Attempts – Reviews unsuccessful authentication events (Event ID 4625).
-🦠 Antivirus Signatures – Checks antivirus signature freshness.
-📊 Automated Reporting – Generates TXT and HTML security reports.
-⚙️ Requirements
+
+ Windows Defender Status – Checks antivirus and real-time protection status.
+ 
+ Windows Firewall – Identifies disabled firewall profiles.
+ 
+ Windows Updates – Detects failed Windows update events.
+ 
+ Startup Programs – Lists programs configured to run at startup for manual review.
+ 
+ Failed Login Attempts – Reviews unsuccessful authentication events (Event ID 4625).
+ 
+ Antivirus Signatures – Checks antivirus signature freshness.
+ 
+ Automated Reporting – Generates TXT and HTML security reports.
+
+ 
+ Requirements
+ 
 Windows 10 / Windows 11
+
 Windows PowerShell 5.1 or later
+
 Administrator privileges recommended
+
 Windows Defender enabled for Defender-specific checks
-📥 Installation
+
+
+
+Installation
 
 Clone the repository:
 
