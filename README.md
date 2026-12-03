@@ -1,7 +1,5 @@
 🛡️ Windows Daily Security Audit
 
-!PowerShell !Platform !Purpose !Status
-
 A lightweight PowerShell-based security auditing tool designed to perform daily Windows endpoint security checks.
 
 The script automates several defensive security checks and generates detailed TXT and HTML reports, helping Blue Team analysts identify potential security weaknesses and monitor endpoint security posture.
